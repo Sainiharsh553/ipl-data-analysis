@@ -1,120 +1,132 @@
-# \# 🏏 IPL Data Analysis
+\# 🏏 IPL Data Analysis using Python
 
-# 
 
-# \## 📌 Overview
 
-# This project analyzes IPL (Indian Premier League) data using Python to extract meaningful insights about teams, matches, and player performance.
+\## 📌 Overview
 
-# 
+This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover insights about match results, team performance, and player statistics.
 
-# \---
 
-# 
 
-# \## 🎯 Objectives
+\---
 
-# \- Analyze match results and winning trends  
 
-# \- Understand toss impact on matches  
 
-# \- Identify top teams and players  
+\## 🎯 Objectives
 
-# \- Explore season-wise performance  
+\- Analyze match-winning trends  
 
-# 
+\- Study toss impact on match outcomes  
 
-# \---
+\- Identify top-performing teams  
 
-# 
+\- Analyze player performance and consistency  
 
-# \## 📊 Datasets Used
 
-# \- IPL Matches Dataset  
 
-# \- IPL Ball-by-Ball Dataset  
+\---
 
-# \- IPL Overall Dataset  
 
-# 
 
-# \---
+\## 📊 Datasets Used
 
-# 
+\- matches.csv → Contains match-level information  
 
-# \## 🛠 Tools \& Technologies
+\- deliveries.csv → Ball-by-ball data of IPL matches  
 
-# \- Python  
+\- Additional dataset used for extended analysis  
 
-# \- Pandas  
 
-# \- NumPy  
 
-# \- Matplotlib  
+\---
 
-# \- Seaborn  
 
-# \- Jupyter Notebook  
 
-# 
+\## 🛠 Tools \& Technologies
 
-# \---
+\- Python  
 
-# 
+\- Pandas  
 
-# \## 📈 Key Analysis
+\- NumPy  
 
-# \- Data Cleaning \& Preprocessing  
+\- Matplotlib  
 
-# \- Exploratory Data Analysis (EDA)  
+\- Seaborn  
 
-# \- Team Performance Analysis  
+\- Jupyter Notebook  
 
-# \- Player Statistics Analysis  
 
-# \- Data Visualization  
 
-# 
+\---
 
-# \---
 
-# 
 
-# \## 📂 Project Files
+\## 📈 Key Analysis
 
-# \- IPL DATA analysis project.ipynb  
+\- Data Cleaning \& Preprocessing  
 
-# \- matches.csv  
+\- Handling missing values  
 
-# \- deliveries.csv  
+\- Team-wise performance comparison  
 
-# \- players.csv  
+\- Player statistics analysis  
 
-# 
+\- Data visualization using graphs  
 
-# \---
 
-# 
 
-# \## 🚀 How to Run
+\---
 
-# 1\. Open Jupyter Notebook  
 
-# 2\. Install required libraries:
 
-# &#x20;  pip install pandas numpy matplotlib seaborn  
+\## 📂 Project Files
 
-# 3\. Run all cells  
+\- IPL\_Data\_Analysis.ipynb  
 
-# 
+\- matches.csv  
 
-# \---
+\- deliveries.csv  
 
-# 
+\- (third dataset file)  
 
-# \## 🙌 Author
 
-# Harsh Saini
+
+\---
+
+
+
+\## 📸 Sample Output
+
+(Add your graph screenshot here)
+
+
+
+\---
+
+
+
+\## 🚀 How to Run
+
+1\. Open the notebook in Jupyter Notebook  
+
+2\. Install required libraries:
+
+&#x20;  pip install pandas numpy matplotlib seaborn  
+
+3\. Run all cells  
+
+
+
+\---
+
+
+
+\## 🙌 Author
+
+\*\*Harsh Saini\*\*  
+
+📧 sainiharsh553@gmail.com
 
 
 
