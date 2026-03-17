@@ -98,16 +98,11 @@ This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover
 
 \## 📸 Sample Output
 
-<img src="toss\_impact.png" width="600"/>
+<img src="https://raw.githubusercontent.com/Sainiharsh553/ipl-data-analysis/main/toss_impact.png" width="600"/>
 
+<img src="https://raw.githubusercontent.com/Sainiharsh553/ipl-data-analysis/main/total_runs_per_season.png" width="600"/>
 
-
-<img src="total\_runs\_per\_season.png" width="600"/>
-
-
-
-<img src="top\_batsman\_runs.png" width="600"/>
-
+<img src="https://raw.githubusercontent.com/Sainiharsh553/ipl-data-analysis/main/top_batsman_runs.png" width="600"/>
 
 
 \---
