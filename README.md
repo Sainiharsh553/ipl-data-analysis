@@ -30,11 +30,11 @@ This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover
 
 \## 📊 Datasets Used
 
-\- matches.csv → Contains match-level information  
+\- IPL Matches 2008-2020.csv → Contains match-level information  
 
-\- deliveries.csv → Ball-by-ball data of IPL matches  
+\- IPL Ball-by-Ball 2008-2020.csv → Ball-by-ball data of IPL matches  
 
-\- Additional dataset used for extended analysis  
+\- IPL Dataset.csv → Additional dataset used for extended analysis  
 
 
 
@@ -84,11 +84,11 @@ This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover
 
 \- IPL\_Data\_Analysis.ipynb  
 
-\- matches.csv  
+\- IPL Matches 2008-2020.csv  
 
-\- deliveries.csv  
+\- IPL Ball-by-Ball 2008-2020.csv  
 
-\- (third dataset file)  
+\- IPL Dataset.csv  
 
 
 
@@ -98,9 +98,13 @@ This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover
 
 \## 📸 Sample Output
 
-(Add your graph screenshot here)
 
 
+!\[Toss Impact](toss\_impact.png)
+
+!\[Runs per Season](total\_runs\_per\_season.png)
+
+!\[Top Batsmen](top\_batsman\_runs.png)
 
 \---
 
@@ -124,7 +128,7 @@ This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover
 
 \## 🙌 Author
 
-\*\*Harsh Saini\*\*  
+Harsh Saini  
 
 📧 sainiharsh553@gmail.com
 
