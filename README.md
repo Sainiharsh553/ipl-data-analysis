@@ -100,11 +100,15 @@ This project performs Exploratory Data Analysis (EDA) on IPL datasets to uncover
 
 
 
-!\[Toss Impact](toss\_impact.png)
+<img src="./toss\_impact.png" width="600"/>
 
-!\[Runs per Season](total\_runs\_per\_season.png)
 
-!\[Top Batsmen](top\_batsman\_runs.png)
+
+<img src="./total\_runs\_per\_season.png" width="600"/>
+
+
+
+<img src="./top\_batsman\_runs.png" width="600"/>
 
 \---
 
